@@ -9,3 +9,21 @@
 # Squad: SubSquad activation file (local to this machine)
 .squad-workstream
 .mcp.json
+
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+override.tf
+*_override.tf
+
+# Squad: generated tool files, recreated by the Squad CLI
+.squad/templates/
+.squad/.first-run
+.github/skills/
+.copilot/
+.vscode/

@@ -1,0 +1,19 @@
+{
+  "universe_usage_history": [
+    {
+      "universe": "descriptive",
+      "used_at": "2026-12-24T00:24:05.873-06:00",
+      "assignment_id": "devsecops-portfolio-2026-12-24"
+    }
+  ],
+  "assignment_cast_snapshots": {
+    "devsecops-portfolio-2026-12-24": {
+      "universe": "descriptive",
+      "names": ["Lead", "Infrastructure", "Security", "Docs"],
+      "project": "Public DevSecOps portfolio",
+      "requested_by": "Ernest Arueyingho"
+    }
+  },
+  "transaction_id": "01d428ad-c476-4327-981c-c1c505d6d7a3",
+  "registry_revision": 1
+}
