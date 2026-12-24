@@ -1,0 +1,37 @@
+{
+  "schema": "squad-agent-provenance/v1",
+  "schema_version": 1,
+  "revision": 1,
+  "generated_at": "2026-12-24T00:24:05.873-06:00",
+  "agents": {
+    "lead": {
+      "persistent_name": "Lead",
+      "universe": "descriptive",
+      "created_at": "2026-12-24T00:24:05.873-06:00",
+      "legacy_named": false,
+      "status": "active"
+    },
+    "infrastructure": {
+      "persistent_name": "Infrastructure",
+      "universe": "descriptive",
+      "created_at": "2026-12-24T00:24:05.873-06:00",
+      "legacy_named": false,
+      "status": "active"
+    },
+    "security": {
+      "persistent_name": "Security",
+      "universe": "descriptive",
+      "created_at": "2026-12-24T00:24:05.873-06:00",
+      "legacy_named": false,
+      "status": "active"
+    },
+    "docs": {
+      "persistent_name": "Docs",
+      "universe": "descriptive",
+      "created_at": "2026-12-24T00:24:05.873-06:00",
+      "legacy_named": false,
+      "status": "active"
+    }
+  },
+  "transaction_id": "01d428ad-c476-4327-981c-c1c505d6d7a3"
+}
